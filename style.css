@@ -1,0 +1,203 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h2 {
+    color: #805bb0;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #444;
+}
+
+nav a:hover, .materials a:hover {
+    color: #805bb0;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 7%;
+    background: #f7f3fc;
+}
+
+.hero div, .hero img {
+    width: 50%;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #49365e;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+.hero img {
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.btn {
+    display: inline-block;
+    background: #805bb0;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* Sections */
+section {
+    padding: 60px 7%;
+}
+
+section > h2 {
+    text-align: center;
+    color: #49365e;
+    margin-bottom: 30px;
+}
+
+/* Cards */
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    background: white;
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #805bb0;
+    margin: 10px 0;
+}
+
+.card p {
+    margin-bottom: 10px;
+}
+
+.card video, .card audio {
+    width: 100%;
+    display: block;
+    margin-top: 10px;
+}
+
+/* Study Materials */
+.materials {
+    max-width: 800px;
+    margin: auto;
+}
+
+.materials p {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.materials a {
+    color: #805bb0;
+}
+
+/* About */
+#about {
+    background: #f7f3fc;
+}
+
+#about p {
+    margin-bottom: 15px;
+}
+
+#about ul {
+    padding-left: 25px;
+}
+
+/* Footer */
+footer {
+    background: #30283b;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header, .hero {
+        flex-direction: column;
+    }
+
+    header {
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero div, .hero img {
+        width: 100%;
+    }
+
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
