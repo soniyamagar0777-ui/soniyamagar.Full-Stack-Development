@@ -1,5 +1,5 @@
-
 <?php
+require 'session_config.php';
 if (PHP_SAPI === 'cli-server') {
     // php -S on your computer: through the tunnel
     $host = '127.0.0.1;port=3307';

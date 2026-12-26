@@ -1,4 +1,5 @@
 <?php
+require 'session_config.php';
 require 'config.php';
 $pdo = new PDO($dsn, $user, $pass);
 $pdo->setAttribute(

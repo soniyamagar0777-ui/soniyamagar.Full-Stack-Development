@@ -1,6 +1,7 @@
 
 <?php
 require 'connect.php';
+require 'session_config.php';
 
 
 $name = '';
